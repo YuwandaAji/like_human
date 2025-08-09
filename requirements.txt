@@ -1,2 +1,2 @@
-fastai
-fastcore
+fastai==2.8.3
+fastcore==1.8.7
